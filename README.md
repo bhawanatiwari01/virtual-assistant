@@ -1,4 +1,4 @@
-# NOVA - virtual-assistant
+# NOVA - virtual assistant
 NOVA is a lightweight, web-based virtual assistant built using HTML, CSS, and JavaScript. It responds to specific, pre-defined voice and text commands to perform automated tasks.
 
 ## Features
